@@ -6,8 +6,8 @@
 
 
 
-answer1 = 18
-answer2 = 123
+answer1 = 33
+answer2 = 312
 
 #
 
