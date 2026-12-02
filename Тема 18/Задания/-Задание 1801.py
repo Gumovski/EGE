@@ -7,7 +7,7 @@
 
 
 answer1 = 18
-answer2 = 130
+answer2 = 123
 
 #
 
