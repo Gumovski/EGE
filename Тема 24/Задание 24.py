@@ -9,7 +9,7 @@
 # 012
 count = 0
 m = 0
-with open('24.txt') as f:
+with open('Задание 24.txt') as f:
     for c in f.readline():
         if (c == 'L' and count % 3 == 0) or \
            (c == 'D' and count % 3 == 1) or \
